@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<title>Home</title>
+
+
+
+<style>
+    body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0F111A; /* deeper dark */
+    color: #EAEAEA;
+}
+
+    
+
+    nav {
+    background-color: #11131F;
+    padding: 18px 0;
+    border-bottom: 1px solid #222;
+}
+
+    
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 0 25px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: #FFFFFF;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: #FF6A00;
+    }
+
+    /* Hero Section */
+    .hero {
+        text-align: center;
+        padding: 100px 20px;
+        background: linear-gradient(135deg, #1B1F3B, #2C2F3E);
+        animation: fadeSlideIn 1s ease-out;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+        color: #FF6A00;
+        animation: fadeInText 2s ease-out forwards;
+        opacity: 0;
+    }
+
+    .hero p {
+        font-size: 20px;
+        color: #CCCCCC;
+        max-width: 600px;
+        margin: 20px auto 0 auto;
+        animation: fadeInText 2.5s ease-out forwards;
+        opacity: 0;
+    }
+
+    /* Games Section */
+    .games {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .games h2 {
+        margin-bottom: 50px;
+        font-size: 36px;
+        color: #FF6A00;
+        animation: fadeInText 3s ease-out forwards;
+        opacity: 0;
+    }
+
+    .game-container {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .game-card {
+        background-color: #3A3F55;
+        width: 260px;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: transform 0.3s, box-shadow 0.3s;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        opacity: 0;
+        transform: translateY(30px);
+        animation: cardPop 1s forwards;
+    }
+
+    .game-card:nth-child(1) { animation-delay: 3.5s; }
+    .game-card:nth-child(2) { animation-delay: 3.8s; }
+    .game-card:nth-child(3) { animation-delay: 4.1s; }
+
+    .game-card:hover {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    }
+
+    .game-card img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+    .game-content {
+        padding: 20px;
+    }
+
+    .game-content h3 {
+        margin: 10px 0;
+        color: #FFFFFF;
+    }
+
+    .game-content p {
+        font-size: 14px;
+        margin-bottom: 15px;
+        color: #CCCCCC;
+    }
+
+    .game-content button {
+        background-color: #FF6A00;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .game-content button:hover {
+        background-color: #FF8C42;
+    }
+
+    /* Animations */
+    @keyframes fadeSlideIn {
+        0% { opacity: 0; transform: translateY(-20px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInText {
+        to { opacity: 1; }
+    }
+
+    @keyframes cardPop {
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        nav ul {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+        }
+
+        .games h2 {
+            font-size: 28px;
+        }
+    }
+
+    /* News Section */
+.news {
+    padding: 60px 20px;
+text-align: center;
+
+}
+
+.news h2 {
+    font-size: 36px;
+    color: #FF6A00;
+    margin-bottom: 40px;
+}
+
+.news-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.news-card {
+    background-color: #1A1D2B;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+
+
+.news-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+
+.news-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 20px;
+}
+
+.news-content h3 {
+    margin-bottom: 10px;
+}
+
+.news-content p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #CCCCCC;
+}
+
+.news-content a {
+    text-decoration: none;
+    color: #FF6A00;
+    font-weight: bold;
+}
+
+.featured {
+    padding: 60px 20px;
+}
+
+.featured-content {
+    max-width: 1000px;
+    margin: auto;
+    background: #3A3F55;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.featured-content img {
+    width: 100%;
+    display: block;
+}
+
+.featured-text {
+    padding: 20px;
+}
+
+.featured-text h2 {
+    color: #FF6A00;
+}
+
+.featured-text a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    background: #FF6A00;
+    padding: 8px 15px;
+    border-radius: 6px;
+    color: black;
+    font-weight: bold;
+}
+
+.category {
+    display: inline-block;
+    font-size: 12px;
+    background: #FF6A00;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.main-layout {
+    display: flex;
+    gap: 40px;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.content {
+    flex: 3;
+}
+
+.sidebar {
+    flex: 1;
+    background: #1A1D2B;
+    padding: 20px;
+    border-radius: 12px;
+    height: fit-content;
+}
+
+.sidebar h3 {
+    color: #FF6A00;
+    margin-top: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: #B5B5B5;
+    font-size: 14px;
+}
+
+.sidebar ul li a:hover {
+    color: #FF6A00;
+}
+@media (max-width: 900px) {
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .news-card:first-child {
+        grid-column: span 1;
+    }
+}
+
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.news-card:first-child {
+    grid-column: span 2;
+    padding: 30px;
+}
+.news-card:first-child h3 {
+    font-size: 26px;
+}
+
+.news-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+body {
+    background-color: #0E0F14;
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1px;
+}
+
+.hero {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle at top, rgba(255,106,0,0.2), transparent 60%);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #A0A3B1;
+    font-size: 1.2rem;
+}
+
+.articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 60px 10%;
+}
+
+.article-card {
+    background: #161821;
+    padding: 25px;
+    border-radius: 16px;
+    transition: 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.article-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.article-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 4px;
+    background: #FF6A00;
+    transition: 0.4s;
+}
+
+.article-card:hover::before {
+    left: 0;
+}
+
+body {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.sidebar {
+    background: #161821;
+    padding: 25px;
+    border-radius: 16px;
+}
+
+.sidebar h3 {
+    border-left: 4px solid #FF6A00;
+    padding-left: 10px;
+}
+
+.trending {
+    padding: 40px 10%;
+    background: #12131A;
+}
+
+.trending h2 {
+    margin-bottom: 20px;
+}
+
+.slider {
+    overflow: hidden;
+    background: #161821;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.slides {
+    display: flex;
+    animation: slide 12s infinite;
+}
+
+.slide {
+    min-width: 100%;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    33% { transform: translateX(-100%); }
+    66% { transform: translateX(-200%); }
+    100% { transform: translateX(0); }
+}
+
+.play-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #FF6A00;
+    color: #fff;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.play-btn:hover {
+    background: #ff8c33;
+    transform: scale(1.05);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-column h3 {
+    margin-bottom: 20px;
+    color: #fff;
+    border-left: 4px solid #FF6A00;
+    padding-left: 10px;
+}
+
+.footer-logo {
+    font-size: 1.8rem;
+    color: #FF6A00;
+    margin-bottom: 15px;
+}
+
+.footer-column p {
+    line-height: 1.6;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column li {
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.footer-column li:hover {
+    color: #FF6A00;
+}
+
+.social-links span {
+    display: inline-block;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.social-links span:hover {
+    color: #FF6A00;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #1A1C24;
+    padding-top: 20px;
+    font-size: 0.85rem;
+}
+
+
+@media (max-width: 768px){
+
+/* Navbar */
+nav{
+flex-direction: column;
+align-items: flex-start;
+}
+
+/* Main layout */
+.main-container{
+grid-template-columns: 1fr;
+}
+
+/* Sidebar */
+.sidebar{
+display:none;
+}
+
+/* Cards */
+.game-card, .news-card{
+width:100%;
+}
+
+/* Text */
+h1{
+font-size:1.8rem;
+}
+
+}
+
+@media (max-width: 768px){
+
+/* Navbar */
+nav{
+flex-direction: column;
+align-items: flex-start;
+}
+
+/* Main layout */
+.main-container{
+grid-template-columns: 1fr;
+}
+
+/* Sidebar */
+.sidebar{
+display:none;
+}
+
+/* Cards */
+.game-card, .news-card{
+width:100%;
+}
+
+/* Text */
+h1{
+font-size:1.8rem;
+}
+
+}
+
+a, button, .card{
+transition: all 0.3s ease;
+}
+
+.card:hover{
+transform: translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+section{
+padding:60px 20px;
+}
+
+h2{
+margin-bottom:20px;
+}
+
+p{
+line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      
+
+
+
+    </ul>
+</nav>
+<section class="hero">
+    <h1>LEVEL UP YOUR GAMING WORLD</h1>
+    <p>Latest news, reviews and pro insights</p>
+</section>
+
+<section class="trending">
+    <h2>🔥 Trending Now</h2>
+    <div class="slider">
+        <div class="slides">
+            <div class="slide">Call of Duty Update Shocks Players</div>
+            <div class="slide">Fortnite New Map Revealed</div>
+            <div class="slide">EA Sports FC Sales Record</div>
+        </div>
+    </div>
+</section>
+<button class="cta-btn">Read Latest News</button>
+
+<section class="games">
+    <h2>Popular Games</h2>
+
+    <div class="game-container">
+
+        <div class="game-card">
+           
+            <img src="images/maxresdefault.jpg" alt="Game 1">
+            <div class="game-content">
+                <h3>Racing Pro</h3>
+                <p>Experience high-speed racing action and compete worldwide.</p>
+                <a href="https://example.com/game" target="_blank" class="play-btn">Play</a>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <img src="images/images.webp" alt="Game 2">
+            <div class="game-content">
+                <h3>Battle Arena</h3>
+                <p>Fight enemies and become the ultimate arena champion.</p>
+                <a href="https://example.com/game" target="_blank" class="play-btn">Play</a>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <img src="images/images (1).webp" alt="Game 3">
+            <div class="game-content">
+                <h3>Adventure Quest</h3>
+                <p>Explore mysterious lands and complete epic missions.</p>
+                <a href="https://example.com/game" target="_blank" class="play-btn">Play</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="featured">
+    <div class="featured-content">
+        <img src="images/Jason_and_Lucia_02_landscape.webp" alt="Featured News">
+        <div class="featured-text">
+            <h2>GTA 6 Breaks Internet With New Trailer</h2>
+            <p>The latest trailer has shattered view records and introduced new gameplay mechanics.</p>
+            <a href="news.html">Read Full Story</a>
+        </div>
+    </div>
+</section>
+
+<section class="main-layout">
+
+    <div class="content">
+        <div class="news-grid">
+
+            <div class="news-card">
+                <img src="https://via.placeholder.com/800x300" alt="Featured">
+
+                <span class="category">ESPORTS</span>
+                <h3>Championship Finals Shock Fans</h3>
+                <p>The finals ended with an unexpected comeback victory.</p>
+                <a href="news.html">Read More</a>
+            </div>
+        
+            <div class="news-card">
+                <span class="category">CONSOLE</span>
+                <h3>PS6 Rumors Surface Online</h3>
+                <p>Leaks suggest Sony may already be testing next-gen hardware.</p>
+                <a href="news.html">Read More</a>
+            </div>
+        
+            <div class="news-card">
+                <span class="category">PC</span>
+                <h3>Top 10 RPG Games This Year</h3>
+                <p>A look at the most immersive RPGs dominating PC gaming.</p>
+                <a href="news.html">Read More</a>
+            </div>
+        
+            <div class="news-card">
+                <span class="category">REVIEWS</span>
+                <h3>Battle Arena Review</h3>
+                <p>We break down gameplay, graphics, and performance.</p>
+                <a href="news.html">Read More</a>
+            </div>
+        
+        </div>
+        
+    </div>
+
+    <aside class="sidebar">
+        <h3>🔥 Trending</h3>
+        <ul>
+            <li><a href="#">GTA 6 Trailer</a></li>
+            <li><a href="#">Top 10 RPG Games</a></li>
+            <li><a href="#">PS6 Rumors</a></li>
+        </ul>
+
+        <h3>⭐ Editor's Pick</h3>
+        <p>Our top story this week dives into the evolution of esports worldwide.</p>
+
+        <h3>🏷 Categories</h3>
+        <ul>
+            <li><a href="#">Console</a></li>
+            <li><a href="#">PC</a></li>
+            <li><a href="#">Esports</a></li>
+            <li><a href="#">Reviews</a></li>
+        </ul>
+    </aside>
+
+</section>
+
+
+    </div>
+</section>
+
+
+</body>
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Brand Column -->
+        <div class="footer-column">
+            <h2 class="footer-logo">GameVerse</h2>
+            <p>
+                Your ultimate destination for in-depth game reviews,
+                industry news, and next-gen gaming analysis.
+            </p>
+        </div>
+
+        <!-- Featured Games -->
+        <div class="footer-column">
+            <h3>Featured Games</h3>
+            <ul>
+                <li>Grand Theft Auto VI</li>
+                <li>Elden Ring</li>
+                <li>Cyberpunk 2077</li>
+                <li>Spider-Man 2</li>
+            </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li>Home</li>
+                <li>Reviews</li>
+                <li>News</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <!-- Social -->
+        <div class="footer-column">
+            <h3>Connect</h3>
+            <p>Follow us for daily updates</p>
+            <div class="social-links">
+                <span>Twitter</span>
+                <span>Instagram</span>
+                <span>YouTube</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 GameVerse. All Rights Reserved.
+    </div>
+
+</footer>
+</html>

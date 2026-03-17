@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .social-section{
+    text-align:center;
+    padding:80px 20px;
+    background:#0d0d0d;
+    color:white;
+    }
+    
+    .social-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    max-width:900px;
+    margin:auto;
+    margin-top:40px;
+    }
+    
+    .social-card{
+    background:#161616;
+    padding:30px;
+    border-radius:10px;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+    border:1px solid #222;
+    }
+    
+    .social-card span{
+    font-size:2rem;
+    display:block;
+    margin-bottom:10px;
+    }
+    
+    .social-card:hover{
+    transform:translateY(-6px);
+    border-color:#ff6a00;
+    box-shadow:0 10px 25px rgba(255,106,0,0.3);
+    }
+
+    .tip-section{
+padding:80px 20px;
+background:#111;
+color:white;
+text-align:center;
+}
+
+.tip-form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-top:30px;
+}
+
+.tip-form input,
+.tip-form textarea{
+padding:14px;
+border:none;
+background:#1a1a1a;
+color:white;
+border-radius:6px;
+border:1px solid #333;
+}
+
+.tip-form button{
+padding:14px;
+background:#ff6a00;
+border:none;
+color:white;
+font-weight:bold;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.tip-form button:hover{
+background:#ff8533;
+}
+
+.response-section{
+padding:80px 20px;
+background:#0d0d0d;
+color:white;
+text-align:center;
+}
+
+.response-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+max-width:900px;
+margin:40px auto 0;
+}
+
+.response-card{
+background:#161616;
+padding:30px;
+border-radius:10px;
+border:1px solid #222;
+transition:0.3s;
+}
+
+.response-card span{
+font-size:2rem;
+display:block;
+margin-bottom:10px;
+}
+
+.response-card:hover{
+transform:translateY(-5px);
+border-color:#ff6a00;
+box-shadow:0 8px 20px rgba(255,106,0,0.3);
+}
+
+.team-section{
+padding:80px 20px;
+background:#111;
+color:white;
+text-align:center;
+}
+
+.team-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+max-width:1000px;
+margin:40px auto 0;
+}
+
+.team-card{
+background:#161616;
+padding:30px;
+border-radius:10px;
+border:1px solid #222;
+transition:0.3s;
+}
+
+.team-card img{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+.team-card h3{
+margin-bottom:5px;
+}
+
+.role{
+color:#ff6a00;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.bio{
+font-size:0.9rem;
+color:#ccc;
+}
+
+
+.team-card:hover{
+transform:translateY(-6px);
+border-color:#ff6a00;
+box-shadow:0 8px 20px rgba(255,106,0,0.3);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-column h3 {
+    margin-bottom: 20px;
+    color: #fff;
+    border-left: 4px solid #FF6A00;
+    padding-left: 10px;
+}
+
+.footer-logo {
+    font-size: 1.8rem;
+    color: #FF6A00;
+    margin-bottom: 15px;
+}
+
+.footer-column p {
+    line-height: 1.6;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column li {
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.footer-column li:hover {
+    color: #FF6A00;
+}
+
+.social-links span {
+    display: inline-block;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.social-links span:hover {
+    color: #FF6A00;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #1A1C24;
+    padding-top: 20px;
+    font-size: 0.85rem;
+}
+
+</style>
+<body>
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="contact-section">
+    <h1>Contact Us</h1>
+    <p>Have a tip, review request, or partnership idea? Reach out.</p>
+
+    <div class="contact-container">
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+       <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p>Email: contact@gamingmag.com</p>
+            <p>Location: Nairobi, Kenya</p>
+            <p>Response Time: Within 24 hours</p>
+        </div>
+
+    </div>
+</section>
+<section class="social-section">
+
+    <h2>Join The Community</h2>
+    <p>Follow us for breaking gaming news, reviews, and exclusive updates.</p>
+    
+    <div class="social-grid">
+    
+    <a href="#" class="social-card twitter">
+    <span>🐦</span>
+    <h3>Twitter / X</h3>
+    <p>Live gaming updates</p>
+    </a>
+    
+    <a href="#" class="social-card youtube">
+    <span>▶</span>
+    <h3>YouTube</h3>
+    <p>Trailers & gameplay</p>
+    </a>
+    
+    <a href="#" class="social-card discord">
+    <span>💬</span>
+    <h3>Discord</h3>
+    <p>Join the community</p>
+    </a>
+    
+    <a href="#" class="social-card twitch">
+    <span>🎮</span>
+    <h3>Twitch</h3>
+    <p>Live streams</p>
+    </a>
+    
+    </div>
+    
+    </section>
+    <section class="tip-section">
+
+        <h2>Submit a Gaming Tip</h2>
+        <p>Got a leak, news tip, or indie game we should cover? Send it to us.</p>
+        
+        <form class="tip-form">
+        
+        <input type="text" placeholder="Your Name">
+        
+        <input type="email" placeholder="Your Email">
+        
+        <input type="text" placeholder="Game / Topic">
+        
+        <textarea placeholder="Tell us about the tip..." rows="6"></textarea>
+        
+        <button type="submit">Submit Tip</button>
+        
+        </form>
+        
+        </section>
+        <section class="response-section">
+
+            <h2>Our Response Time</h2>
+            <p>We review every message and tip. Here's how fast you can expect a reply.</p>
+            
+            <div class="response-grid">
+            
+            <div class="response-card">
+            <span>⚡</span>
+            <h3>News Tips</h3>
+            <p>Within 12 hours</p>
+            </div>
+            
+            <div class="response-card">
+            <span>📧</span>
+            <h3>General Inquiries</h3>
+            <p>Within 24 hours</p>
+            </div>
+            
+            <div class="response-card">
+            <span>🎮</span>
+            <h3>Game Review Requests</h3>
+            <p>1–2 Days</p>
+            </div>
+            
+            </div>
+            
+            </section>
+            <section class="team-section">
+
+                <h2>Meet The Editorial Team</h2>
+                <p>The gamers behind the news, reviews, and guides.</p>
+                
+                <div class="team-grid">
+                
+                <div class="team-card">
+                <img src="images/ChatGPT Image Mar 12, 2026, 11_20_18 AM.png" alt="Editor">
+                <h3>Alex Carter</h3>
+                <p class="role">Editor-in-Chief</p>
+                <p class="bio">Covers AAA releases and industry trends.</p>
+                </div>
+                
+                <div class="team-card">
+                <img src="images/ChatGPT Image Mar 12, 2026, 11_18_31 AM.png" alt="Reviewer">
+                <h3>Maya Chen</h3>
+                <p class="role">Senior Game Reviewer</p>
+                <p class="bio">Focused on gameplay mechanics and story depth.</p>
+                </div>
+                
+                <div class="team-card">
+                <img src="images/ChatGPT Image Mar 10, 2026, 01_25_08 PM.png" alt="News Writer">
+                <h3>Jordan Blake</h3>
+                <p class="role">Gaming News Writer</p>
+                <p class="bio">Tracks breaking news and esports updates.</p>
+                </div>
+                
+                </div>
+                
+                </section>
+                <script>
+                    if(email === ""){
+alert("Please enter your email")
+return
+}
+
+if(!email.includes("@")){
+alert("Enter a valid email")
+return
+}
+
+if(!email.includes("@")){
+alert("Enter a valid email")
+return
+}
+
+button.innerText = "Submitting..."
+button.disabled = true
+
+async function loadRating(){
+const res = await fetch("/rating/elden-ring")
+const data = await res.json()
+
+document.getElementById("avgRating").innerText =
+"⭐ " + data.average.toFixed(1)
+}
+
+loadRating()
+
+                </script>
+                <p id="avgRating"></p>
+</body>
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Brand Column -->
+        <div class="footer-column">
+            <h2 class="footer-logo">GameVerse</h2>
+            <p>
+                Your ultimate destination for in-depth game reviews,
+                industry news, and next-gen gaming analysis.
+            </p>
+        </div>
+
+        <!-- Featured Games -->
+        <div class="footer-column">
+            <h3>Featured Games</h3>
+            <ul>
+                <li>Grand Theft Auto VI</li>
+                <li>Elden Ring</li>
+                <li>Cyberpunk 2077</li>
+                <li>Spider-Man 2</li>
+            </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li>Home</li>
+                <li>Reviews</li>
+                <li>News</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+
+        <!-- Social -->
+        <div class="footer-column">
+            <h3>Connect</h3>
+            <p>Follow us for daily updates</p>
+            <div class="social-links">
+                <span>Twitter</span>
+                <span>Instagram</span>
+                <span>YouTube</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 GameVerse. All Rights Reserved.
+    </div>
+
+</footer>
+</html>
